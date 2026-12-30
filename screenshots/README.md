@@ -1,0 +1,1 @@
+Add genuine screenshots captured from the running app here. Suggested: briefing dashboard, source filter, and Markdown download.
